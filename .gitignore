@@ -1,0 +1,9 @@
+.DS_Store
+.vercel/
+.env*
+!.env.example
+*.db*
+*.sqlite*
+practice.csv*
+solutions/*
+!solutions/.gitkeep
